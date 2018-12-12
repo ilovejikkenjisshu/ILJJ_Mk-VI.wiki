@@ -6,7 +6,7 @@ ILJJ Mk-VIの設定ファイル。
 
 ```toml
 [general]
-  token = 'TOKENTOKENTOKENTOKEN'
+  token = '{{ TOKEN }}'
 
 [commands.hello]
   module = 'hello'
